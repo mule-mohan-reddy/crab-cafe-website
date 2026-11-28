@@ -1,0 +1,866 @@
+
+/* =====================================
+   CRAB - PREMIUM CAFE WEBSITE CONCEPT
+   MAIN STYLESHEET
+===================================== */
+
+
+/* 1. RESET AND GLOBAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --dark: #12110F;
+    --brown: #241C17;
+    --brown-light: #33251C;
+    --gold: #C69A58;
+    --cream: #F5EFE5;
+    --muted: #B8AA99;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background-color: var(--dark);
+    color: var(--cream);
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: min(1150px, 90%);
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+
+/* 2. NAVIGATION BAR */
+
+.header {
+    width: 100%;
+    background: rgba(18, 17, 15, 0.97);
+    border-bottom: 1px solid rgba(198, 154, 88, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+}
+
+.logo {
+    flex-shrink: 0;
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.1;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.logo small {
+    display: block;
+    font-family: "DM Sans", sans-serif;
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    color: var(--gold);
+}
+
+.nav-button {
+    flex-shrink: 0;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 11px 20px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background: var(--cream);
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--cream);
+    font-size: 28px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 680px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(18, 17, 15, 0.96) 0%,
+            rgba(18, 17, 15, 0.78) 48%,
+            rgba(18, 17, 15, 0.25) 100%
+        ),
+        url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    padding-top: 50px;
+    padding-bottom: 100px;
+}
+
+.hero h1 {
+    max-width: 700px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(48px, 7vw, 88px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--gold);
+}
+
+.hero-description {
+    max-width: 490px;
+    color: #D0C5B8;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: var(--dark);
+    border: 1px solid var(--gold);
+}
+
+.btn-primary:hover {
+    background: var(--cream);
+    border-color: var(--cream);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid rgba(245, 239, 229, 0.55);
+    color: var(--cream);
+}
+
+.btn-outline:hover {
+    background: var(--cream);
+    color: var(--dark);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 5%;
+    right: 5%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #D0C5B8;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* 4. INTRODUCTION SECTION */
+
+.intro {
+    background: var(--dark);
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.intro h2,
+.section-heading h2,
+.contact-section h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.intro-text p {
+    color: var(--muted);
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 13px;
+    margin-top: 10px;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+}
+
+
+/* 5. RESTAURANT AMBIENCE SECTION */
+
+.restaurant-section {
+    padding: 100px 5%;
+    background-color: #1A1714;
+}
+
+.restaurant-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 55px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.restaurant-text h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    color: var(--cream);
+    line-height: 1.2;
+    margin: 15px 0 20px;
+    font-weight: 500;
+}
+
+.restaurant-text p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.restaurant-text .section-label {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.restaurant-text .image-note {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 18px;
+}
+
+.restaurant-photo {
+    overflow: hidden;
+    border: 1px solid rgba(198, 154, 88, 0.2);
+}
+
+.restaurant-photo img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.restaurant-photo:hover img {
+    transform: scale(1.04);
+}
+
+
+/* 6. MENU SECTION */
+
+.menu-section {
+    background: var(--brown);
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+    margin-bottom: 18px;
+}
+
+.section-heading h2 span {
+    color: var(--gold);
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.menu-card {
+    min-width: 0;
+    background: #1B1713;
+    border: 1px solid rgba(198, 154, 88, 0.12);
+    transition: transform 0.35s ease, border-color 0.35s ease;
+    overflow: hidden;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+}
+
+.menu-image {
+    height: 250px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--brown-light);
+}
+
+.menu-image span {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 5px 11px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* MENU IMAGES */
+
+.coffee-image {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.08)),
+        url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=85");
+}
+
+.cold-coffee-image {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.08)),
+        url("https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85");
+}
+
+.bakery-image {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.08)),
+        url("../images/bakery.jpg");
+}
+
+.dessert-image {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.08)),
+        url("../images/dessert.jpg");
+}
+
+.sandwich-image {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.08)),
+        url("https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=85");
+}
+
+.savoury-image {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.08)),
+        url("https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85");
+}
+
+.menu-card-content {
+    padding: 25px;
+}
+
+.card-category {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.menu-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.menu-card-content > p:last-child {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.menu-note {
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+
+/* 7. DELIVERY SECTION */
+
+.delivery-section {
+    background: var(--dark);
+}
+
+.delivery-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.delivery-text h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.delivery-text h2 span {
+    color: var(--gold);
+}
+
+.delivery-description {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.delivery-note {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 18px;
+}
+
+.delivery-image {
+    min-height: 400px;
+    position: relative;
+    background:
+        linear-gradient(
+            rgba(18, 17, 15, 0.15),
+            rgba(18, 17, 15, 0.45)
+        ),
+        url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.delivery-image-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    color: var(--cream);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* 8. EXPERIENCE SECTION */
+
+.experience {
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(18, 17, 15, 0.84),
+            rgba(18, 17, 15, 0.88)
+        ),
+        url("https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.experience-content {
+    max-width: 700px;
+}
+
+.experience h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(40px, 6vw, 68px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.experience h2 span {
+    color: var(--gold);
+}
+
+.experience-content > p:not(.eyebrow) {
+    color: var(--muted);
+    max-width: 500px;
+    margin: 0 auto 30px;
+}
+
+
+/* 9. CONTACT SECTION */
+
+.contact-section {
+    background: var(--dark);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.contact-section h2 {
+    margin-bottom: 20px;
+}
+
+.contact-section h2 span {
+    color: var(--gold);
+}
+
+.contact-grid > div:first-child > p:last-child {
+    max-width: 430px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.contact-details {
+    background: var(--brown);
+    padding: 35px;
+    border: 1px solid rgba(198, 154, 88, 0.15);
+}
+
+.contact-item {
+    margin-bottom: 28px;
+}
+
+.contact-item h3 {
+    color: var(--gold);
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    color: var(--cream);
+    font-size: 14px;
+}
+
+.contact-item small {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+
+/* 10. FOOTER */
+
+.footer {
+    background: #0C0B0A;
+    border-top: 1px solid rgba(198, 154, 88, 0.15);
+    padding: 45px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-content > p {
+    max-width: 350px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(245, 239, 229, 0.1);
+    padding-top: 20px;
+}
+
+
+/* 11. TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .intro-grid {
+        gap: 40px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-grid {
+        gap: 35px;
+    }
+
+}
+
+
+/* 12. MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    html {
+        scroll-padding-top: 76px;
+    }
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .navbar {
+        min-height: 75px;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #1B1713;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        border-bottom: 1px solid rgba(198, 154, 88, 0.2);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 620px;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding-top: 40px;
+        padding-bottom: 120px;
+    }
+
+    .hero h1 {
+        font-size: 49px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        font-size: 9px;
+        gap: 5px;
+    }
+
+    .intro-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-image {
+        height: 230px;
+    }
+
+    .delivery-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .delivery-image {
+        min-height: 300px;
+    }
+
+    .experience {
+        background-attachment: scroll;
+    }
+
+    .contact-details {
+        padding: 25px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .copyright {
+        text-align: left;
+    }
+
+}
+
+
+/* 13. SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .menu-card-content {
+        padding: 20px;
+    }
+
+}
+
+
+/* 14. ACCESSIBILITY AND INTERACTION */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+
+    .experience {
+        background-attachment: scroll;
+    }
+
+}
